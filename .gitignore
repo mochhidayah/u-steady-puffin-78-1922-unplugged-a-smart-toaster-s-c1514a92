@@ -1,0 +1,7 @@
+node_modules/
+.output/
+output/
+*.log
+.DS_Store
+# toaster crumbs: local test output from smoke runs, never shipped
+/tmp/toaster-test/
